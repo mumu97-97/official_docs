@@ -90,7 +90,7 @@ export default function PixelBlastBackground() {
     const initBackgroundParticles = () => {
       particlesRef.current = [];
       // 增加初始背景粒子数量
-      for (let i = 0; i < 150; i++) {
+      for (let i = 0; i < 20; i++) {
         const particle = createParticle(
           Math.random() * canvas.width,
           Math.random() * canvas.height,
